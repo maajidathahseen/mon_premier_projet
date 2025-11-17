@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparaison HTML, CSS et Langages de Programmation</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background: #f4f7fb;
+        }
+        h1, h2 {
+            color: #1e3a5f;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 25px;
+            background: white;
+        }
+        th, td {
+            border: 1px solid #ccd4e0;
+            padding: 10px;
+        }
+        th {
+            background: #e3eaf3;
+        }
+        p {
+            margin: 15px 0;
+        }
+        .note {
+            font-weight: bold;
+            background: #d8f1ff;
+            padding: 10px;
+            border-left: 4px solid #1e88e5;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>1 – Rôles et différences entre HTML et CSS</h1>
+
+    <table>
+        <tr>
+            <th>Critère</th>
+            <th>HTML</th>
+            <th>CSS</th>
+        </tr>
+        <tr>
+            <td>Rôle</td>
+            <td>Structure le contenu d’une page web (texte, images, liens, etc.).</td>
+            <td>Met en forme et stylise le contenu (couleurs, polices, espacements, animations).</td>
+        </tr>
+        <tr>
+            <td>Type</td>
+            <td>Langage de balisage (définition de la structure).</td>
+            <td>Langage de feuille de style (définition de l’apparence).</td>
+        </tr>
+        <tr>
+            <td>Exemple</td>
+            <td>
+                Exemple de Format :<br><br>
+                <code>
+                    &lt;h1&gt;Exemple de Format&lt;/h1&gt;<br>
+                    &lt;p&gt;Mon 1er exemple.&lt;/p&gt;
+                </code>
+            </td>
+            <td>—</td>
+        </tr>
+        <tr>
+            <td>Dépendance</td>
+            <td>Indépendant, mais souvent utilisé avec CSS et JavaScript.</td>
+            <td>Dépend du HTML pour appliquer les styles.</td>
+        </tr>
+    </table>
+
+    <p class="note">
+        Le CSS est la solution qui permet de transformer vos pages HTML en interfaces esthétiques et dynamiques.
+    </p>
+
+    <h1>2 – Langage de balisage (HTML/CSS) vs Langage de programmation (ex. : Python)</h1>
+
+    <table>
+        <tr>
+            <th>Critère</th>
+            <th>Langage de balisage (HTML/CSS)</th>
+            <th>Langage de programmation (Python, JavaScript, etc.)</th>
+        </tr>
+        <tr>
+            <td>Fonction</td>
+            <td>Décrit la structure et l’apparence.</td>
+            <td>Permet de créer des logiques, des calculs, des interactions dynamiques.</td>
+        </tr>
+        <tr>
+            <td>Exécution</td>
+            <td>Interprété par le navigateur, pas de logique complexe.</td>
+            <td>Exécuté par un ordinateur ou un serveur (gère données, conditions, boucles).</td>
+        </tr>
+        <tr>
+            <td>Exemple d’utilisation</td>
+            <td>Créer une page web statique.</td>
+            <td>Automatiser des tâches, créer une application dynamique, traiter des données.</td>
+        </tr>
+        <tr>
+            <td>Capacités</td>
+            <td>Ne peut pas faire de calculs ou de décisions.</td>
+            <td>Peut manipuler des données, interagir avec une base de données, etc.</td>
+        </tr>
+    </table>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparaison HTML et CSS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Comparaison : Avantages et Inconvénients de HTML et CSS</h1>
+    </header>
+
+    <main>
+        <section class="comparaison">
+            <h2>HTML</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Avantages</th>
+                            <th>Inconvénients</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Structure claire : Définit la hiérarchie et l’organisation du contenu (titres, paragraphes, listes, etc.).</td>
+                            <td>Pas de style : Sans CSS, le design est basique et peu attrayant.</td>
+                        </tr>
+                        <tr>
+                            <td>Universel : Compatible avec tous les navigateurs et appareils.</td>
+                            <td>Statique : Ne permet pas de créer des interactions dynamiques (besoin de JavaScript).</td>
+                        </tr>
+                        <tr>
+                            <td>Facile à apprendre : Syntaxe simple et intuitive pour les débutants.</td>
+                            <td>Limité aux balises : Impossible de créer des animations ou des effets visuels avancés.</td>
+                        </tr>
+                        <tr>
+                            <td>SEO-friendly : Les balises sémantiques (&lt;header&gt;, &lt;article&gt;, etc.) améliorent le référencement.</td>
+                            <td>Pas de logique : Impossible de faire des calculs ou de traiter des données.</td>
+                        </tr>
+                        <tr>
+                            <td>Base indispensable : Tout site web commence par du HTML.</td>
+                            <td>Maintenance : Les grandes structures HTML peuvent devenir complexes à gérer.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="comparaison">
+            <h2>CSS</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Avantages</th>
+                            <th>Inconvénients</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Design personnalisable : Permet de styliser entièrement un site (couleurs, polices, espacements, etc.).</td>
+                            <td>Compatibilité : Certains effets CSS ne s’affichent pas de la même façon sur tous les navigateurs.</td>
+                        </tr>
+                        <tr>
+                            <td>Séparation du contenu et de la forme : Le HTML gère la structure, le CSS gère l’apparence (meilleure organisation du code).</td>
+                            <td>Courbe d’apprentissage : Les propriétés avancées (Flexbox, Grid, animations) peuvent être complexes pour les débutants.</td>
+                        </tr>
+                        <tr>
+                            <td>Réutilisable : Un seul fichier CSS peut styliser plusieurs pages HTML.</td>
+                            <td>Performances : Un CSS mal optimisé peut ralentir le chargement des pages.</td>
+                        </tr>
+                        <tr>
+                            <td>Responsive Design : Permet d’adapter le design à tous les écrans (mobile, tablette, desktop) avec les media queries.</td>
+                            <td>Spécificité et héritage : Les règles de priorité (spécificité) peuvent rendre le CSS difficile à déboguer.</td>
+                        </tr>
+                        <tr>
+                            <td>Effets visuels avancés : Animations, transitions, ombres, dégradés, etc.</td>
+                            <td>Pas de logique : Impossible de gérer des données ou des interactions utilisateur (besoin de JavaScript).</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 - Maajida Thahseen</p>
+    </footer>
+</body>
+</html>
+
+
+
