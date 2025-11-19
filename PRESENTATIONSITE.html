@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Résumé : HTML, CSS, Programmation, CMS</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background: #f7f9fc;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            color: #0a4cbd;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            background: white;
+        }
+
+        table th {
+            background: #e6eeff;
+            padding: 12px;
+            font-size: 18px;
+            color: #0047a3;
+        }
+
+        table td {
+            padding: 12px;
+            border: 1px solid #d9d9d9;
+        }
+
+        .section {
+            margin-top: 50px;
+        }
+
+        .box {
+            background: #ffffff;
+            padding: 20px;
+            border-left: 6px solid #0a4cbd;
+            margin: 20px 0;
+            border-radius: 6px;
+        }
+
+        ul {
+            margin-left: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Les rôles et différences de HTML et CSS</h1>
+
+    <h2>1 – Rôles et différences entre HTML et CSS</h2>
+
+    <table>
+        <tr>
+            <th>Critère</th>
+            <th>HTML</th>
+            <th>CSS</th>
+        </tr>
+
+        <tr>
+            <td>Rôle</td>
+            <td>Structure le contenu d’une page web (texte, images, liens, etc.).</td>
+            <td>Met en forme et stylise le contenu (couleurs, polices, espacements, animations).</td>
+        </tr>
+
+        <tr>
+            <td>Type</td>
+            <td>Langage de balisage.</td>
+            <td>Langage de feuille de style.</td>
+        </tr>
+
+        <tr>
+            <td>Exemple</td>
+            <td>
+                <code>&lt;h1&gt;Exemple de Format&lt;/h1&gt;<br>
+                &lt;p&gt;Mon 1er exemple.&lt;/p&gt;</code>
+            </td>
+            <td>—</td>
+        </tr>
+
+        <tr>
+            <td>Dépendance</td>
+            <td>Indépendant, mais souvent utilisé avec CSS et JavaScript.</td>
+            <td>Dépend du HTML pour appliquer les styles.</td>
+        </tr>
+    </table>
+
+    <p><strong>Le CSS est la solution qui permet de transformer vos pages HTML en interfaces esthétiques et dynamiques.</strong></p>
+
+
+    <!-- --- SECTION 2 --- -->
+    <div class="section">
+        <h2>2 – Langage de balisage (HTML/CSS) vs langage de programmation (Python)</h2>
+
+        <table>
+            <tr>
+                <th>Critère</th>
+                <th>Langage de balisage</th>
+                <th>Langage de programmation</th>
+            </tr>
+
+            <tr>
+                <td>Fonction</td>
+                <td>Décrit la structure et l’apparence.</td>
+                <td>Crée des logiques, calculs, interactions dynamiques.</td>
+            </tr>
+
+            <tr>
+                <td>Exécution</td>
+                <td>Interprété par le navigateur.</td>
+                <td>Exécuté par un ordinateur ou serveur.</td>
+            </tr>
+
+            <tr>
+                <td>Exemple d’utilisation</td>
+                <td>Créer une page web statique.</td>
+                <td>Automatisation, applications dynamiques, IA...</td>
+            </tr>
+
+            <tr>
+                <td>Capacités</td>
+                <td>Pas de calculs ni décisions.</td>
+                <td>Manipule des données, conditions, bases de données.</td>
+            </tr>
+        </table>
+    </div>
+
+
+    <!-- --- AVANTAGES / INCONVENIENTS --- -->
+    <div class="section">
+        <h2>Avantages & Inconvénients</h2>
+
+        <h3>HTML</h3>
+        <table>
+            <tr><th>Avantages</th><th>Inconvénients</th></tr>
+            <tr>
+                <td>
+                    <ul>
+                        <li>Structure claire</li>
+                        <li>Universel et compatible</li>
+                        <li>Facile à apprendre</li>
+                        <li>SEO-friendly</li>
+                        <li>Base indispensable</li>
+                    </ul>
+                </td>
+                <td>
+                    <ul>
+                        <li>Pas de style sans CSS</li>
+                        <li>Statique</li>
+                        <li>Pas d’interactions</li>
+                        <li>Pas de logique</li>
+                        <li>Maintenance difficile</li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+
+        <h3>CSS</h3>
+        <table>
+            <tr><th>Avantages</th><th>Inconvénients</th></tr>
+            <tr>
+                <td>
+                    <ul>
+                        <li>Design personnalisable</li>
+                        <li>Séparation du fond et de la forme</li>
+                        <li>Réutilisable</li>
+                        <li>Responsive</li>
+                        <li>Effets avancés</li>
+                    </ul>
+                </td>
+                <td>
+                    <ul>
+                        <li>Compatibilité variable</li>
+                        <li>Courbe d’apprentissage</li>
+                        <li>Performances liées à l’optimisation</li>
+                        <li>Spécificité parfois complexe</li>
+                        <li>Pas de logique</li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+
+    <!-- --- CMS --- -->
+    <div class="section">
+        <h2>Qu’est-ce qu’un CMS ?</h2>
+
+        <div class="box">
+            Un CMS (Content Management System) permet de créer, gérer et mettre à jour un site web sans coder.
+        </div>
+
+        <h3>Exemples connus</h3>
+        <ul>
+            <li><strong>WordPress</strong> — le plus utilisé au monde.</li>
+            <li><strong>Shopify</strong> — boutiques en ligne.</li>
+            <li><strong>Drupal</strong> — très technique.</li>
+            <li><strong>Squarespace</strong> — très design.</li>
+        </ul>
+    </div>
+
+    <!-- --- CYCLE DE VIE --- -->
+    <div class="section">
+        <h2>Cycle de vie d’une application web</h2>
+
+        <ol>
+            <li><strong>Idée / Analyse</strong></li>
+            <li><strong>Conception</strong> (maquettes, architecture)</li>
+            <li><strong>Développement</strong><br>
+                Front-end : HTML / CSS / JavaScript<br>
+                Back-end : Python, Node.js, PHP<br>
+                Base de données : MySQL, PostgreSQL…
+            </li>
+            <li><strong>Tests</strong> (fonctionnels, sécurité, mobile…)</li>
+            <li><strong>Mise en ligne</strong> (hébergement, domaine, HTTPS)</li>
+            <li><strong>Maintenance & évolutions</strong></li>
+        </ol>
+    </div>
+
+</body>
+</html>
+
